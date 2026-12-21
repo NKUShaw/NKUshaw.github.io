@@ -324,6 +324,7 @@
         .ode-project video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #161d1d; border-radius: 6px; }
         .ode-project .ode-video-link { display: inline-block; margin-top: 8px; color: var(--accent-color); font-size: .88em; }
         @media (max-width: 650px) { .ode-project .ode-videos { grid-template-columns: 1fr; } .ode-project { padding: 16px; } }
+    #news-list > li:nth-child(n+6) { display: none; }
     </style>
 </head>
 <body>
@@ -420,38 +421,17 @@
                 <li><strong>[2025.09.23]</strong> Our paper were accepted by NIPS 2025 RegML Workshop and NIPS 2025 FoRLM Workshop.</li>
                 <li><strong>[2025.08.05]</strong> Our paper was accepted by CIKM 2025.</li>
                 <li><strong>[2025.07.10]</strong> Our paper was accepted by ECAI 2025.</li>
-                
-                <li class="hidden-news" style="display: none;"><strong>[2025.06.25]</strong> Our papers were accepted by ICCV 2025.</li>
-                <li class="hidden-news" style="display: none;"><strong>[2025.06.16]</strong> Started internship at Mayo Clinic, Rochester, MN until August. 23, 2025.</li>
-                <li class="hidden-news" style="display: none;"><strong>[2025.06.09]</strong> Our paper was accepted by ICML 2025 CFAgentic Workshop <strong>Oral</strong>.</li>
-                <li class="hidden-news" style="display: none;"><strong>[2025.03.06]</strong> Our paper was accepted by ICLR 2025 Bi-Align Workshop.</li>
-                <li class="hidden-news" style="display: none;"><strong>[2024.11.29]</strong> Our paper was accepted by COLING 2025.</li>
-                <li class="hidden-news" style="display: none;"><strong>[2024.11.16]</strong> Our paper was accepted by LoG 2024.</li>
-                <li class="hidden-news" style="display: none;"><strong>[2024.07.15]</strong> Our paper was accepted by CIKM 2024.</li>
-                <li class="hidden-news" style="display: none;"><strong>[2024.06.07]</strong> Our paper was accepted by ICIP 2024.</li>
+                <li><strong>[2025.06.25]</strong> Our papers were accepted by ICCV 2025.</li>
+                <li><strong>[2025.06.16]</strong> Started internship at Mayo Clinic, Rochester, MN until August. 23, 2025.</li>
+                <li><strong>[2025.06.09]</strong> Our paper was accepted by ICML 2025 CFAgentic Workshop <strong>Oral</strong>.</li>
+                <li><strong>[2025.03.06]</strong> Our paper was accepted by ICLR 2025 Bi-Align Workshop.</li>
+                <li><strong>[2024.11.29]</strong> Our paper was accepted by COLING 2025.</li>
+                <li><strong>[2024.11.16]</strong> Our paper was accepted by LoG 2024.</li>
+                <li><strong>[2024.07.15]</strong> Our paper was accepted by CIKM 2024.</li>
+                <li><strong>[2024.06.07]</strong> Our paper was accepted by ICIP 2024.</li>
             </ul>
-            
-            <div style="margin-top: 10px;">
-                <button id="toggle-news-btn" onclick="toggleNews()" style="background:none; border:none; color:#3498db; cursor:pointer; font-size:0.95em; padding:0; text-decoration:underline;">
-                    Show More
-                </button>
-            </div>
         </section>
     
-        <script>
-            function toggleNews() {
-                const hiddenItems = document.querySelectorAll('.hidden-news');
-                const btn = document.getElementById('toggle-news-btn');
-                
-                const isHidden = hiddenItems[0].style.display === 'none';
-    
-                hiddenItems.forEach(item => {
-                    item.style.display = isHidden ? '' : 'none';
-                });
-    
-                btn.innerText = isHidden ? 'Show Less' : 'Show More';
-            }
-        </script>
     
         <section id="submitted-projects">
             <h2>📝 Submitted Projects</h2>
