@@ -324,7 +324,7 @@
         .ode-project video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #161d1d; border-radius: 6px; }
         .ode-project .ode-video-link { display: inline-block; margin-top: 8px; color: var(--accent-color); font-size: .88em; }
         @media (max-width: 650px) { .ode-project .ode-videos { grid-template-columns: 1fr; } .ode-project { padding: 16px; } }
-    #news-list > li:nth-child(n+6) { display: none; }
+    #news-list:not(.is-expanded) > li:nth-child(n+6) { display: none; }
     </style>
 </head>
 <body>
@@ -430,6 +430,16 @@
                 <li><strong>[2024.07.15]</strong> Our paper was accepted by CIKM 2024.</li>
                 <li><strong>[2024.06.07]</strong> Our paper was accepted by ICIP 2024.</li>
             </ul>
+            <button type="button" id="toggle-news-btn" aria-expanded="false" aria-controls="news-list" style="margin-top:10px; background:none; border:none; color:#3498db; cursor:pointer; font-size:0.95em; padding:0; text-decoration:underline;">Show More</button>
+            <script>
+                const newsButton = document.getElementById('toggle-news-btn');
+                const newsList = document.getElementById('news-list');
+                newsButton.addEventListener('click', () => {
+                    const expanded = newsList.classList.toggle('is-expanded');
+                    newsButton.setAttribute('aria-expanded', String(expanded));
+                    newsButton.textContent = expanded ? 'Show Less' : 'Show More';
+                });
+            </script>
         </section>
     
     
